@@ -8,27 +8,32 @@ In this page we provide some information that should be useful for users who wan
     `cd mappingpedia-engine`
 2. Download the library files used by mappingpedia-engine and unzip it
 
-    `wget https://github.com/oeg-upm/mappingpedia-engine/releases/download/v0.0.1/lib.zip`
+    `wget https://github.com/oeg-upm/mappingpedia-engine/releases/download/v0.0.6/lib.zip`
 
     `unzip lib.zip`
 
-3. Download the latest mappingpedia-engine jar file and rename it to mappingpedia-engine.jar
+3. Download the latest mappingpedia-engine jar file into the target subfolder (create it if not exists), modify the config.properties and rename it to mappingpedia-engine.jar
+    `mkdir target` 
 
-    `wget https://github.com/oeg-upm/mappingpedia-engine/releases/download/v0.0.1/mappingpedia-r2rml-0.0.1-SNAPSHOT.jar`
+    `cd target` 
+
+    `wget https://github.com/oeg-upm/mappingpedia-engine/releases/download/v0.0.6/mappingpedia-engine-r2rml-0.0.6-SNAPSHOT.jar.original`
 
     `unlink mappingpedia-engine.jar` 
 
-    `ln -s mappingpedia-r2rml-0.0.1-SNAPSHOT.jar mappingpedia-r2rml.jar`
+    `ln -s https://github.com/oeg-upm/mappingpedia-engine/releases/download/v0.0.6/mappingpedia-engine-r2rml-0.0.6-SNAPSHOT.jar.original mappingpedia-engine.jar`
+
+    `cd ..` 
 
 4. Download the example files
 
-    `wget https://github.com/oeg-upm/mappingpedia-engine/releases/download/v0.0.1/manifest.ttl`
+    `wget https://github.com/oeg-upm/mappingpedia-engine/releases/download/v0.0.6/manifest.ttl`
 
-    `wget https://github.com/oeg-upm/mappingpedia-engine/releases/download/v0.0.1/r2rml.ttl`
+    `wget https://github.com/oeg-upm/mappingpedia-engine/releases/download/v0.0.6/mapping.ttl`
 
 5. Download the batch file and run it
 
-    `wget https://github.com/oeg-upm/mappingpedia-engine/releases/download/v0.0.1/run.sh`
+    `wget https://github.com/oeg-upm/mappingpedia-engine/releases/download/v0.0.6/run.sh`
 
     `chmod +x run.sh`
 
