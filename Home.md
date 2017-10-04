@@ -6,7 +6,7 @@ Do not forget to modify the properties files in src/main/resources
 
     `git clone https://github.com/oeg-upm/mappingpedia-engine`
 
-    `cd mappingpedia-r2rml`
+    `cd mappingpedia-engine`
 
     `mvn spring-boot:run`
 Test it using the html file: uploadclient.html
