@@ -1,6 +1,7 @@
 In this page we provide some information that should be useful for users who want to install and make use of morph-RDB from a linux command line.
 
-Do not forget to modify the properties files in src/main/resources
+Do not forget to modify the application.properties and config.properties files in src/main/resources
+
 
 ## Installing mappingpedia-engine using git/maven
 
