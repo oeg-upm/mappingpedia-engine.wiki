@@ -1,6 +1,6 @@
 In this page we provide some information that should be useful for users who want to install and make use of morph-RDB from a linux command line.
 
-##Installing mappingpedia-engine using git/maven
+## Installing mappingpedia-engine using git/maven
     `git clone https://github.com/oeg-upm/mappingpedia-engine`
 
     `cd mappingpedia-r2rml`
@@ -12,7 +12,7 @@ Test it using the html file: uploadclient.html
 
 
 
-##Installing mappingpedia-engine manually
+## Installing mappingpedia-engine manually
 1. Create a new directory for the mappingpedia-engine files
 
     `mkdir mappingpedia-engine`
