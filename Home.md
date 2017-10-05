@@ -4,6 +4,16 @@ Do not forget to modify the application.properties and config.properties files i
 
 Do not forget to install RML-Mapper
 
+## Installing morph-RDB
+`git clone https://github.com/oeg-upm/morph-rdb.git`
+
+`cd morph-rdb`
+
+`mvn install`
+
+
+
+
 ## Installing the modified version RML-Mapper from fpriyatna
 
 `git clone --recursive https://github.com/fpriyatna/RML-Mapper.git`
@@ -67,7 +77,6 @@ Test it using the html file: uploadclient.html
     `chmod +x run.sh`
 
     `./run.sh`
-
 
 
 
