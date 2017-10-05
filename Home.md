@@ -2,8 +2,21 @@ In this page we provide some information that should be useful for users who wan
 
 Do not forget to modify the application.properties and config.properties files in src/main/resources
 
+Do not forget to install RML-Mapper
 
+## Installing the modified version RML-Mapper from fpriyatna
+    git clone --recursive https://github.com/fpriyatna/RML-Mapper.git
+
+    cd RML-Mapper
+
+    git submodule update --init --recursive
+
+    git submodule foreach git pull origin master
+
+    bin/RML-Mapper
+    
 ## Installing mappingpedia-engine using git/maven
+
 
     `git clone https://github.com/oeg-upm/mappingpedia-engine`
 
