@@ -16,13 +16,10 @@ Do not forget to install RML-Mapper
     bin/RML-Mapper
     
 ## Installing mappingpedia-engine using git/maven
+`git clone https://github.com/oeg-upm/mappingpedia-engine`
+`cd mappingpedia-engine`
+`mvn spring-boot:run`
 
-
-    `git clone https://github.com/oeg-upm/mappingpedia-engine`
-
-    `cd mappingpedia-engine`
-
-    `mvn spring-boot:run`
 Test it using the html file: uploadclient.html
 
 
