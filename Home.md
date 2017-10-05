@@ -5,15 +5,16 @@ Do not forget to modify the application.properties and config.properties files i
 Do not forget to install RML-Mapper
 
 ## Installing the modified version RML-Mapper from fpriyatna
-    git clone --recursive https://github.com/fpriyatna/RML-Mapper.git
 
-    cd RML-Mapper
+`git clone --recursive https://github.com/fpriyatna/RML-Mapper.git`
 
-    git submodule update --init --recursive
+`cd RML-Mapper`
 
-    git submodule foreach git pull origin master
+`git submodule update --init --recursive`
 
-    bin/RML-Mapper
+`git submodule foreach git pull origin master`
+
+`bin/RML-Mapper`
     
 ## Installing mappingpedia-engine using git/maven
 
