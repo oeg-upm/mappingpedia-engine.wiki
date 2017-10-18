@@ -1,8 +1,8 @@
 In this page we provide some information that should be useful for users who want to install and make use of morph-RDB from a linux command line.
 
-Do not forget to modify the application.properties and config.properties files in src/main/resources
-
-Do not forget to install RML-Mapper
+Do not forget to:
+* modify application.properties and config.properties files in src/main/resources
+* add a new file called config.properies in src/main/resources -> see example: https://github.com/oeg-upm/mappingpedia-engine/wiki/config.properties
 
 ## Installing morph-RDB
 `git clone https://github.com/oeg-upm/morph-rdb.git`
@@ -10,8 +10,6 @@ Do not forget to install RML-Mapper
 `cd morph-rdb`
 
 `mvn install`
-
-
 
 
 ## Installing the modified version RML-Mapper from fpriyatna
