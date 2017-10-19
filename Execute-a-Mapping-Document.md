@@ -14,3 +14,4 @@ Recommended parameters (CKAN needs this information)
 
 Propose next steps:
 * _Generate a manifest for the mapping execution result and relate it with PROV ontology?_
+* _Retrieve mapping execution result from GitHub or CKAN for mapping documents that have been executed and the dataset and mapping document haven't been changed_
