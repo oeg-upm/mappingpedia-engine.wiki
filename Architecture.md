@@ -1,1 +1,1 @@
-Architecture
+![Architecture of mappingpedia-engine](https://github.com/oeg-upm/mappingpedia-engine/raw/775bccf10afb110832d2128372698c1aecd8a6a4/docs/images/architecture.png)
