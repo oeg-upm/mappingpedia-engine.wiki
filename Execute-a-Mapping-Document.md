@@ -7,7 +7,7 @@ Recommended parameters (CKAN needs this information)
 * `organizationId`
 * `datasetId`
 
-1. Execute mapping document (mappingURL)
+1. Execute mapping document (`mappingURL`)
 2. Store mapping execution result on GitHub
 3. Store mapping execution result on CKAN
     * As a new resource of the package `datasetId`
