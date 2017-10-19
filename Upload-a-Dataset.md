@@ -11,8 +11,8 @@ Required parameters:
 2. Store datasetFile and manifest (as files) on GitHub (for evolution purpose)
 3. Store manifest (as triples) in Virtuoso
 4. Store datasetFile on CKAN
-    * organization as `ckan:Organization`
-    * dataset as `ckan:Package`
-    * distribution as `ckan:Resource`
+    * Organization as `ckan:Organization`
+    * Dataset as `ckan:Package`
+    * Distribution as `ckan:Resource`
 
 
