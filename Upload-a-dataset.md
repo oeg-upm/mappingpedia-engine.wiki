@@ -1,4 +1,4 @@
-`$BASE_URI/datasets/{$organizationId}`.  
+**`$BASE_URI/datasets/{$organizationId}`**  
 Required parameters:
 * `datasetFile`
 * `distributionDownloadURL`
