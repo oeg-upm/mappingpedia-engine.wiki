@@ -12,4 +12,5 @@ Recommended parameters (CKAN needs this information)
 3. Store mapping execution result on CKAN
     * As a new resource of the package `datasetId`
 
-_Should we generate a manifest for the mapping execution result? Relate it with PROV ontology?_
+Propose next steps:
+* _Generate a manifest for the mapping execution result and relate it with PROV ontology?_
