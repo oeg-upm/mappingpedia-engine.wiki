@@ -5,9 +5,9 @@ Required parameters:
 
 
 1. Generate the manifest/metadata file of datasetFile. The manifest contains metadata of the dataset.
-    * organization as `foaf:Agent`
-    * dataset as `dcat:Dataset`
-    * distribution as `dcat:Distribution`
+    * Organization (`$organizationId`) as an instance of `foaf:Agent`
+    * Dataset (generated `datasetId`) as as as instance of `dcat:Dataset`
+    * Distribution (`distributionDownloadURL`) as as instance of `dcat:Distribution`
 2. Store datasetFile and manifest (as files) on GitHub (for evolution purpose)
 3. Store manifest (as triples) in Virtuoso
 4. Store datasetFile on CKAN
