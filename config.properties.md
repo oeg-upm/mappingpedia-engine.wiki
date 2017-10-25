@@ -5,7 +5,7 @@ pwd=
 graphname=  
 cleargraph=  
   
-github.enabled=true
+github.enabled=true  
 github.mappingpedia.username=  
 github.mappingpedia.accesstoken=  
 github.repository=  
