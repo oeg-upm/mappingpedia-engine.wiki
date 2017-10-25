@@ -10,6 +10,6 @@ github.mappingpedia.username=
 github.mappingpedia.accesstoken=  
 github.repository=  
 
-ckan.enabled=true
+ckan.enabled=true  
 ckan.url=  
 ckan.key=  
