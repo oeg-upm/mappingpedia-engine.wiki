@@ -1,8 +1,6 @@
-In this page we provide some information that should be useful for users who want to install and make use of morph-RDB from a linux command line.
+In this page, we provide some information that should be useful for users who want to install and make use of morph-RDB from a Linux command line.
 
-Do not forget to:
-* modify application.properties and config.properties files in src/main/resources
-* add a new file called config.properies in src/main/resources -> see example: https://github.com/oeg-upm/mappingpedia-engine/wiki/config.properties
+Do not forget to add a new file called config.properies in src/main/resources -> see example: https://github.com/oeg-upm/mappingpedia-engine/wiki/config.properties
 
 ## Installing morph-RDB
 `git clone https://github.com/oeg-upm/morph-rdb.git`
@@ -30,9 +28,7 @@ Do not forget to:
 
 `cd mappingpedia-engine`
 
-`mvn spring-boot:run`
 
-Test it using the html file: uploadclient.html
 
 
 
@@ -62,19 +58,7 @@ Test it using the html file: uploadclient.html
 
     `cd ..` 
 
-4. Download the example files
 
-    `wget https://github.com/oeg-upm/mappingpedia-engine/releases/download/v0.0.6/manifest.ttl`
-
-    `wget https://github.com/oeg-upm/mappingpedia-engine/releases/download/v0.0.6/mapping.ttl`
-
-5. Download the batch file and run it
-
-    `wget https://github.com/oeg-upm/mappingpedia-engine/releases/download/v0.0.6/run.sh`
-
-    `chmod +x run.sh`
-
-    `./run.sh`
 
 
 
